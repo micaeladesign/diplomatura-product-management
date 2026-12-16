@@ -2,7 +2,7 @@
 
 > **Módulo 1:** Introducción y Conceptos Fundacionales del Product Management
 > Cómo se planifica un producto, desde la reunión diaria hasta la visión a varios años: backlog, roadmap, Planning Onion, canvases de negocio, historias de usuario, Story Mapping, Flow Framework y planificación ágil de releases. Cierra el Módulo 1.
-> 👉 [Fichas de repaso](/modulo-1/unidad-4/fichas.md)
+> 👉 [Fichas de repaso](/modulo-1/unidad-4/fichas.md) · [Apuntes de la clase del 2/12](/modulo-1/unidad-4/clase-02-12.md)
 
 ## Objetivos de la unidad
 

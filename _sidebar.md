@@ -12,13 +12,19 @@
   - [U2 · Apuntes de clase 18/11](/modulo-1/unidad-2/clase-18-11.md)
   - [U3 · Ideación y Lanzamiento](/modulo-1/unidad-3/README.md)
   - [U3 · Fichas de repaso](/modulo-1/unidad-3/fichas.md)
+  - [U3 · Apuntes de clase 25/11](/modulo-1/unidad-3/clase-25-11.md)
   - [U4 · Estrategia de Construcción](/modulo-1/unidad-4/README.md)
   - [U4 · Fichas de repaso](/modulo-1/unidad-4/fichas.md)
+  - [U4 · Apuntes de clase 2/12](/modulo-1/unidad-4/clase-02-12.md)
 
 - **Módulo 2 · UX y Tecnología**
   - [Presentación del módulo](/modulo-2/README.md)
-  - [U1 · Experiencia de Usuario ⏳](/modulo-2/unidad-1/README.md)
-  - [U2 · User Research y MVPs ⏳](/modulo-2/unidad-2/README.md)
+  - [U1 · Experiencia de Usuario](/modulo-2/unidad-1/README.md)
+  - [U1 · Fichas de repaso](/modulo-2/unidad-1/fichas.md)
+  - [U1 · Apuntes de clase 9/12](/modulo-2/unidad-1/clase-09-12.md)
+  - [U2 · User Research y MVPs](/modulo-2/unidad-2/README.md)
+  - [U2 · Fichas de repaso](/modulo-2/unidad-2/fichas.md)
+  - [U2 · Apuntes de clase 16/12](/modulo-2/unidad-2/clase-16-12.md)
   - [U3 · Productos con Software ⏳](/modulo-2/unidad-3/README.md)
   - [U4 · Datos e IA ⏳](/modulo-2/unidad-4/README.md)
 

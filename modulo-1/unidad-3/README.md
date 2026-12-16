@@ -2,7 +2,7 @@
 
 > **Módulo 1:** Introducción y Conceptos Fundacionales del Product Management
 > Cómo generar ideas de solución, nombrarlas, hacerlas crecer y decidir cuándo salir al mercado. Cierra con Design Thinking y Design Sprint como marcos para pasar del problema a una solución validada.
-> 👉 [Fichas de repaso](/modulo-1/unidad-3/fichas.md) · Design Thinking y Design Sprint ya se adelantaron en los [apuntes de la clase del 18/11](/modulo-1/unidad-2/clase-18-11.md)
+> 👉 [Fichas de repaso](/modulo-1/unidad-3/fichas.md) · [Apuntes de la clase del 25/11](/modulo-1/unidad-3/clase-25-11.md) · Design Thinking y Design Sprint ya se adelantaron en los [apuntes de la clase del 18/11](/modulo-1/unidad-2/clase-18-11.md)
 
 ## Objetivos de la unidad
 
